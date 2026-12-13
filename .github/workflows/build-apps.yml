@@ -1,0 +1,105 @@
+# Builds the Windows and Linux apps on GitHub's own computers.
+#
+# When it runs:
+#   - when you publish a Release on GitHub (Releases > Draft a new release >
+#     Publish): the finished apps are attached to that release for download;
+#   - by hand: Actions tab > "Build the Windows and Linux apps" > Run workflow
+#     (the apps then appear under "Artifacts" on the run's page).
+
+name: Build the Windows and Linux apps
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write  # needed to attach the apps to a release
+
+jobs:
+  tests:
+    name: Check the code works
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements-app.txt -r requirements-dev.txt
+      - run: pytest -q
+
+  linux:
+    name: Linux app (AppImage)
+    needs: tests
+    runs-on: ubuntu-22.04  # older Linux = the app runs on more Linux versions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements-app.txt -r requirements-dev.txt
+      - name: Build the app folder
+        run: pyinstaller packaging/india_flood_ai.spec --noconfirm
+      - name: Check the built app works
+        run: dist/IndiaFloodAI/IndiaFloodAI --self-test
+      - name: Make the AppImage
+        run: bash packaging/linux/build_appimage.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IndiaFloodAI-Linux
+          path: dist/IndiaFloodAI-x86_64.AppImage
+      - name: Attach to the release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/IndiaFloodAI-x86_64.AppImage
+
+  windows:
+    name: Windows app (installer and portable zip)
+    needs: tests
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements-app.txt -r requirements-dev.txt
+      - name: Build the app folder
+        run: pyinstaller packaging/india_flood_ai.spec --noconfirm
+      - name: Check the built app works
+        shell: pwsh
+        run: |
+          # The Microsoft runtime files must be inside the app, or it won't start
+          # on PCs without them (GitHub's computers have them, so test it here)
+          foreach ($dll in "vcomp140.dll", "msvcp140.dll") {
+            if (-not (Test-Path "dist\IndiaFloodAI\_internal\lightgbm\bin\$dll")) {
+              Write-Error "$dll is missing from the app"; exit 1
+            }
+          }
+          $run = Start-Process -FilePath "dist\IndiaFloodAI\IndiaFloodAI.exe" -ArgumentList "--self-test" -Wait -PassThru
+          Get-Content "$env:LOCALAPPDATA\IndiaFloodAI\self-test.log"
+          if ($run.ExitCode -ne 0) { exit 1 }
+      - name: Make the installer and the portable zip
+        shell: pwsh
+        run: |
+          $version = (Get-Content VERSION -Raw).Trim()
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          & $iscc "/DMyAppVersion=$version" packaging\windows\installer.iss
+          Compress-Archive -Path dist\IndiaFloodAI -DestinationPath dist\IndiaFloodAI-Windows-portable.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IndiaFloodAI-Windows
+          path: |
+            dist/IndiaFloodAI-Setup-*.exe
+            dist/IndiaFloodAI-Windows-portable.zip
+      - name: Attach to the release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/IndiaFloodAI-Setup-*.exe
+            dist/IndiaFloodAI-Windows-portable.zip
