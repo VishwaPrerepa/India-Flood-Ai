@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=India Flood AI
+Comment=Flood risk for every district in India for the next 7 days
+Exec=IndiaFloodAI
+Icon=india-flood-ai
+Categories=Science;Education;
+Terminal=false

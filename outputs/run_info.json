@@ -1,0 +1,9 @@
+{
+  "run_time": "2026-12-12 17:50",
+  "forecast_for": "2026-12-12 to 2026-12-18",
+  "nasa_data_until": "2026-12-09",
+  "days_from_forecast_model": 2,
+  "weather_versions": 31,
+  "ensemble_source": "GFS ensemble (NOAA), 31 versions, via Open-Meteo",
+  "ai_models": 10
+}

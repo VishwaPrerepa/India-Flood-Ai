@@ -1,0 +1,4 @@
+method,ROC-AUC,PR-AUC,floods caught,alerts that were right,alerts raised
+AI model,0.888,0.198,778/1347 (58%),11.4%,6814
+Rule: rain forecast,0.859,0.129,879/1347 (65%),7.3%,12085
+Rule: flood-prone district,0.689,0.046,663/1347 (49%),4.0%,16432

@@ -1,0 +1,197 @@
+{
+  "features": [
+    "rain_1d",
+    "rain_3d",
+    "rain_7d",
+    "rain_14d",
+    "rain_30d",
+    "rain_60d",
+    "rain_max_1d_7d",
+    "soil_top",
+    "soil_root",
+    "rain_next_3d",
+    "rain_next_7d",
+    "rain_next_max_1d",
+    "region_rain_7d",
+    "region_rain_30d",
+    "region_rain_next_7d",
+    "region300_rain_7d",
+    "region300_rain_30d",
+    "region300_rain_next_7d",
+    "up_rain_7d",
+    "up_rain_30d",
+    "up_rain_next_7d",
+    "up_rain_30d_vs_extreme",
+    "up_rain_next_7d_vs_extreme",
+    "up_snow_60d",
+    "up_temp_7d",
+    "temp_7d",
+    "rain_7d_vs_normal",
+    "rain_next_7d_vs_normal",
+    "rain_7d_vs_extreme",
+    "rain_30d_vs_extreme",
+    "rain_next_7d_vs_extreme",
+    "rain_next_max_1d_vs_extreme",
+    "region_rain_next_7d_vs_extreme",
+    "doy_sin",
+    "doy_cos",
+    "elev_mean",
+    "slope_mean",
+    "flat_frac",
+    "low_land_frac",
+    "river_km",
+    "near_river_frac",
+    "river_size",
+    "catchment_km2",
+    "catchment_outside_india",
+    "annual_rain_normal",
+    "past_floods_per_year"
+  ],
+  "model_files": [
+    "flood_model_b1.txt",
+    "flood_model_b2.txt",
+    "flood_model_b3.txt",
+    "flood_model_b4.txt",
+    "flood_model_b5.txt",
+    "flood_model_b6.txt",
+    "flood_model_b7.txt",
+    "flood_model_b8.txt",
+    "flood_model_b9.txt",
+    "flood_model_b10.txt"
+  ],
+  "model_ensemble": "bootstrap",
+  "alert_levels": {
+    "watch": 0.008846562187652483,
+    "warning": 0.03225357616407011,
+    "severe": 0.08693519175276446
+  },
+  "rule_threshold_mm": 54.969999738037586,
+  "calibration": {
+    "slope": 0.9926316253427717,
+    "intercept": 0.209015509300287
+  },
+  "calibration_check": {
+    "slope": 0.8558297229641917,
+    "intercept": -0.4928648466862029
+  },
+  "brier": {
+    "raw_scores": 0.01589,
+    "calibrated": 0.01608,
+    "always_average": 0.0174
+  },
+  "reliability": [
+    {
+      "group": "(-0.001, 0.005]",
+      "predicted": 0.002864120623379561,
+      "happened": 0.0017562853362203777,
+      "district_weeks": 41565
+    },
+    {
+      "group": "(0.005, 0.01]",
+      "predicted": 0.007081870976404989,
+      "happened": 0.007567964731814842,
+      "district_weeks": 13610
+    },
+    {
+      "group": "(0.01, 0.02]",
+      "predicted": 0.014154057966039852,
+      "happened": 0.019059028534088435,
+      "district_weeks": 9182
+    },
+    {
+      "group": "(0.02, 0.05]",
+      "predicted": 0.031237161996906175,
+      "happened": 0.049489105010464114,
+      "district_weeks": 8123
+    },
+    {
+      "group": "(0.05, 0.1]",
+      "predicted": 0.06726705460712866,
+      "happened": 0.11452853095912587,
+      "district_weeks": 2471
+    },
+    {
+      "group": "(0.1, 0.2]",
+      "predicted": 0.1352494166686862,
+      "happened": 0.26557711950970375,
+      "district_weeks": 979
+    },
+    {
+      "group": "(0.2, 1.0]",
+      "predicted": 0.22914983860675822,
+      "happened": 0.5425531914893617,
+      "district_weeks": 94
+    }
+  ],
+  "sensitivity": [
+    {
+      "inputs": "Landscape data (height, slope, rivers)",
+      "avg change in risk (%)": 1.2,
+      "risk levels that change (%)": 1.5,
+      "if 20% higher, risk changes by (%)": 0.2
+    },
+    {
+      "inputs": "Soil wetness",
+      "avg change in risk (%)": 1.3,
+      "risk levels that change (%)": 1.6,
+      "if 20% higher, risk changes by (%)": 0.8
+    },
+    {
+      "inputs": "Rain forecast upstream",
+      "avg change in risk (%)": 2.2,
+      "risk levels that change (%)": 2.2,
+      "if 20% higher, risk changes by (%)": 1.8
+    },
+    {
+      "inputs": "Rain already fallen (measured)",
+      "avg change in risk (%)": 3.9,
+      "risk levels that change (%)": 5.9,
+      "if 20% higher, risk changes by (%)": 2.8
+    },
+    {
+      "inputs": "Past flood records",
+      "avg change in risk (%)": 10.3,
+      "risk levels that change (%)": 12.1,
+      "if 20% higher, risk changes by (%)": 10.4
+    },
+    {
+      "inputs": "Rain forecast (district and region)",
+      "avg change in risk (%)": 19.7,
+      "risk levels that change (%)": 23.4,
+      "if 20% higher, risk changes by (%)": 20.0
+    }
+  ],
+  "base_rate": 0.01155912232991758,
+  "test_results": [
+    {
+      "method": "AI model",
+      "ROC-AUC": 0.888,
+      "PR-AUC": 0.198,
+      "floods caught": "778/1347 (58%)",
+      "alerts that were right": "11.4%",
+      "alerts raised": 6814
+    },
+    {
+      "method": "Rule: rain forecast",
+      "ROC-AUC": 0.859,
+      "PR-AUC": 0.129,
+      "floods caught": "879/1347 (65%)",
+      "alerts that were right": "7.3%",
+      "alerts raised": 12085
+    },
+    {
+      "method": "Rule: flood-prone district",
+      "ROC-AUC": 0.689,
+      "PR-AUC": 0.046,
+      "floods caught": "663/1347 (49%)",
+      "alerts that were right": "4.0%",
+      "alerts raised": 16432
+    }
+  ],
+  "same_alerts_comparison": {
+    "alerts": 6814,
+    "ai_caught": 778,
+    "rule_caught": 680,
+    "total_floods": 1347
+  }
+}

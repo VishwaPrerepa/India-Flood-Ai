@@ -1,0 +1,28 @@
+showcase,event,date_before,date_flood,district_id,district,state,flooded_km2,share_of_area_seen
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B8221925175605,Baksa,Assam,13.6,0.022
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B47772746709007,Barpeta,Assam,362.5,0.172
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B46490409917345,Bongaigaon,Assam,1.3,0.016
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B56012535339305,Chirang,Assam,0.1,0.004
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B96719327593873,Darrang,Assam,0.0,0.0
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B91472319248603,Goalpara,Assam,33.5,0.139
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B66682530790248,Kamrup,Assam,356.2,0.177
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B38230828972906,Kamrup Metropolitan,Assam,6.5,0.018
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B40995085026980,Nalbari,Assam,138.8,0.131
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B20307518801538,Udalguri,Assam,0.0,0.0
+assam_2022,"Assam floods, June 2022",2022-02-23,2022-06-23,76128533B70570208114113,Ribhoi,Meghalaya,0.0,0.0
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B4745348385341,Araria,Bihar,0.0,0.0
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B5855800361016,Begusarai,Bihar,0.0,0.0
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B12694285477701,Darbhanga,Bihar,31.6,0.044
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B78970756356546,Khagaria,Bihar,27.8,0.087
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B29293163114565,Madhepura,Bihar,11.1,0.007
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B90384580518633,Madhubani,Bihar,9.3,0.009
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B32499449492865,Purnia,Bihar,4.4,0.019
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B24755983727265,Saharsa,Bihar,101.8,0.064
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B66790149147330,Samastipur,Bihar,7.9,0.035
+bihar_2024,"Bihar Kosi floods, Sept-Oct 2024",2024-03-04,2024-10-06,76128533B62794162648247,Supaul,Bihar,47.9,0.023
+punjab_2025,"Punjab floods, Aug 2025",2025-03-12,2025-08-27,76128533B13697452453823,Kangra,Himachal Pradesh,0.2,0.011
+punjab_2025,"Punjab floods, Aug 2025",2025-03-12,2025-08-27,76128533B79652855441225,Kathua,Jammu & Kashmir,1.2,0.02
+punjab_2025,"Punjab floods, Aug 2025",2025-03-12,2025-08-27,76128533B8426545955058,Amritsar,Punjab,58.1,0.065
+punjab_2025,"Punjab floods, Aug 2025",2025-03-12,2025-08-27,76128533B51331331726928,Gurdaspur,Punjab,181.1,0.079
+punjab_2025,"Punjab floods, Aug 2025",2025-03-12,2025-08-27,76128533B41747884279129,Hoshiarpur,Punjab,3.2,0.01
+punjab_2025,"Punjab floods, Aug 2025",2025-03-12,2025-08-27,76128533B19630094725383,Pathankot,Punjab,18.2,0.032

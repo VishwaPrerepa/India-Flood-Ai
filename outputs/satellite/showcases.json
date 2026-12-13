@@ -1,0 +1,14 @@
+{
+  "assam_2022": {
+    "event": "Assam floods, June 2022",
+    "flood_km2_in_view": 912
+  },
+  "bihar_2024": {
+    "event": "Bihar Kosi floods, Sept-Oct 2024",
+    "flood_km2_in_view": 242
+  },
+  "punjab_2025": {
+    "event": "Punjab floods, Aug 2025",
+    "flood_km2_in_view": 262
+  }
+}

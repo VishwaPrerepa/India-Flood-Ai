@@ -1,0 +1,64 @@
+event,start_date,state,district,source
+Assam floods (Brahmaputra),2024-07-01,Assam,Dhubri,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Darrang,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Cachar,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Barpeta,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Morigaon,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Hailakandi,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Kamrup,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Goalpara,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Charaideo,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Biswanath,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Nalbari,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Bongaigaon,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Dibrugarh,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Golaghat,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Hojai,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Assam floods (Brahmaputra),2024-07-01,Assam,Lakhimpur,https://www.asdma.gov.in/pdf/flood_report/2024/Daily_Flood_Report_06.07.2024.pdf
+Himachal cloudbursts,2024-07-31,Himachal Pradesh,Kullu,https://mausam.imd.gov.in/shimla/mcdata/disasterous_event.pdf
+Himachal cloudbursts,2024-07-31,Himachal Pradesh,Mandi,https://mausam.imd.gov.in/shimla/mcdata/disasterous_event.pdf
+Himachal cloudbursts,2024-07-31,Himachal Pradesh,Shimla,https://mausam.imd.gov.in/shimla/mcdata/disasterous_event.pdf
+Tripura floods,2024-08-20,Tripura,Gomati,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,South Tripura,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,Unokoti,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,West Tripura,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,Khowai,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,Dhalai,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,North Tripura,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Tripura floods,2024-08-20,Tripura,Sipahijula,https://reliefweb.int/report/india/situation-report-2-floods-landslides-tripura-date-23rd-august-2024-fri-time-1200-pm-ist
+Gujarat floods,2024-08-26,Gujarat,Vadodara,https://www.business-standard.com/india-news/7-killed-15-000-relocated-300-rescued-in-gujarat-rain-related-incidents-124082701268_1.html
+Gujarat floods,2024-08-26,Gujarat,Panch Mahals,https://www.business-standard.com/india-news/7-killed-15-000-relocated-300-rescued-in-gujarat-rain-related-incidents-124082701268_1.html
+Gujarat floods,2024-08-26,Gujarat,Devbhumi Dwarka,https://www.newsonair.gov.in/gujarat-heavy-rains-continue-in-several-parts-imd-issues-red-alert
+Gujarat floods,2024-08-26,Gujarat,Jamnagar,https://www.newsonair.gov.in/gujarat-heavy-rains-continue-in-several-parts-imd-issues-red-alert
+Gujarat floods,2024-08-26,Gujarat,Anand,https://www.business-standard.com/india-news/7-killed-15-000-relocated-300-rescued-in-gujarat-rain-related-incidents-124082701268_1.html
+Gujarat floods,2024-08-26,Gujarat,Kheda,https://www.business-standard.com/india-news/7-killed-15-000-relocated-300-rescued-in-gujarat-rain-related-incidents-124082701268_1.html
+Gujarat floods,2024-08-26,Gujarat,Morbi,https://www.business-standard.com/india-news/7-killed-15-000-relocated-300-rescued-in-gujarat-rain-related-incidents-124082701268_1.html
+Gujarat floods,2024-08-26,Gujarat,Rajkot,https://www.business-standard.com/india-news/7-killed-15-000-relocated-300-rescued-in-gujarat-rain-related-incidents-124082701268_1.html
+Gujarat floods,2024-08-26,Gujarat,Porbandar,https://www.newsonair.gov.in/gujarat-heavy-rains-continue-in-several-parts-imd-issues-red-alert
+Gujarat floods,2024-08-26,Gujarat,Kachchh,https://www.newsonair.gov.in/gujarat-heavy-rains-continue-in-several-parts-imd-issues-red-alert
+Vijayawada and Khammam floods,2024-08-31,Andhra Pradesh,Krishna,https://www.downtoearth.org.in/natural-disasters/catastrophic-flooding-in-andhra-pradesh-telangana-triggered-by-bay-of-bengal-depression
+Vijayawada and Khammam floods,2024-08-31,Andhra Pradesh,Guntur,https://www.downtoearth.org.in/natural-disasters/catastrophic-flooding-in-andhra-pradesh-telangana-triggered-by-bay-of-bengal-depression
+Vijayawada and Khammam floods,2024-08-31,Telangana,Khammam,https://www.downtoearth.org.in/natural-disasters/catastrophic-flooding-in-andhra-pradesh-telangana-triggered-by-bay-of-bengal-depression
+Vijayawada and Khammam floods,2024-08-31,Telangana,Mahabubabad,https://telanganatoday.com/central-team-continues-visit-to-flood-hit-districts-of-andhra-pradesh
+Vijayawada and Khammam floods,2024-08-31,Telangana,Suryapet,https://www.downtoearth.org.in/natural-disasters/catastrophic-flooding-in-andhra-pradesh-telangana-triggered-by-bay-of-bengal-depression
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Pashchim Champaran,https://www.businesstoday.in/india/story/flood-alert-issued-for-13-districts-in-bihar-after-water-discharges-from-barrages-imd-warns-of-heavy-rainfall-448002-2024-09-29
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Purba Champaran,https://www.businesstoday.in/india/story/flood-alert-issued-for-13-districts-in-bihar-after-water-discharges-from-barrages-imd-warns-of-heavy-rainfall-448002-2024-09-29
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Gopalganj,https://www.businesstoday.in/india/story/flood-alert-issued-for-13-districts-in-bihar-after-water-discharges-from-barrages-imd-warns-of-heavy-rainfall-448002-2024-09-29
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Saran,https://www.businesstoday.in/india/story/flood-alert-issued-for-13-districts-in-bihar-after-water-discharges-from-barrages-imd-warns-of-heavy-rainfall-448002-2024-09-29
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Supaul,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Saharsa,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Madhepura,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Madhubani,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Darbhanga,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Khagaria,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Katihar,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Bhagalpur,https://en.wikipedia.org/wiki/2024_Koshi_flood
+Bihar floods (Kosi and Gandak),2024-09-28,Bihar,Purnia,https://www.downtoearth.org.in/natural-disasters/north-bihar-battles-worsening-floods-affecting-nearly-15-million-people
+Punjab floods,2025-08-26,Punjab,Gurdaspur,https://www.newsonair.gov.in/punjab-hundreds-of-villages-impacted-due-to-floods-in-many-districts-of-state
+Punjab floods,2025-08-26,Punjab,Pathankot,https://www.newsonair.gov.in/punjab-flood-crisis-rescue-ops-underway-as-rivers-overflow-dams-release-water
+Punjab floods,2025-08-26,Punjab,Amritsar,https://www.newsonair.gov.in/punjab-hundreds-of-villages-impacted-due-to-floods-in-many-districts-of-state
+Punjab floods,2025-08-26,Punjab,Firozpur,https://www.newsonair.gov.in/punjab-flood-crisis-rescue-ops-underway-as-rivers-overflow-dams-release-water
+Punjab floods,2025-08-26,Punjab,Fazilka,https://www.newsonair.gov.in/punjab-flood-crisis-rescue-ops-underway-as-rivers-overflow-dams-release-water
+Punjab floods,2025-08-26,Punjab,Kapurthala,https://www.newsonair.gov.in/punjab-flood-crisis-rescue-ops-underway-as-rivers-overflow-dams-release-water
+Punjab floods,2025-08-26,Punjab,Hoshiarpur,https://www.newsonair.gov.in/punjab-flood-crisis-rescue-ops-underway-as-rivers-overflow-dams-release-water
+Punjab floods,2025-08-26,Punjab,Tarn Taran,https://www.newsonair.gov.in/punjab-flood-crisis-rescue-ops-underway-as-rivers-overflow-dams-release-water
